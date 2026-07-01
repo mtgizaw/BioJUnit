@@ -1,0 +1,26 @@
+{
+  "java.import.maven.enabled": true,
+  "java.project.importOnFirstTimeStartup": "automatic",
+  "java.configuration.updateBuildConfiguration": "interactive",
+  "java.compile.nullAnalysis.mode": "automatic",
+  "xml.validation.enabled": false,
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-25",
+      "path": "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.3.9-hotspot",
+      "default": true
+    }
+  ],
+  "maven.executable.path": "C:\\Users\\marth\\AppData\\Local\\Programs\\Apache\\apache-maven-3.9.16\\bin\\mvn.cmd",
+  "java.project.sourcePaths": [
+    "src/main/java",
+    "src/test/java"
+  ],
+  "java.project.outputPath": "target/vscode-classes",
+  "java.project.referencedLibraries": [
+    "C:\\Users\\marth\\.m2\\repository\\org\\openjfx\\javafx-base\\21.0.8\\javafx-base-21.0.8-win.jar",
+    "C:\\Users\\marth\\.m2\\repository\\org\\openjfx\\javafx-controls\\21.0.8\\javafx-controls-21.0.8-win.jar",
+    "C:\\Users\\marth\\.m2\\repository\\org\\openjfx\\javafx-graphics\\21.0.8\\javafx-graphics-21.0.8-win.jar"
+  ],
+  "java.jdt.ls.vmargs": "-XX:+UseParallelGC -XX:GCTimeRatio=4 -XX:AdaptiveSizePolicyWeight=90 -Dsun.zip.disableMemoryMapping=true -Xmx4G -Xms100m -Xlog:disable"
+}
